@@ -1,0 +1,15 @@
+menu "EIT16"
+config EIT_SSID
+    string "5 GHz lab SSID (empty for local bench mode)"
+    default ""
+config EIT_KEY
+    string "Lab WPA2 personal key"
+    default ""
+config EIT_DEST
+    string "UDP receiver IPv4 address, port 5055"
+    default "192.168.1.10"
+config EIT_FREQ
+    int "Frequency in Hz (1000 or 2000)"
+    default 1000
+    range 1000 2000
+endmenu
