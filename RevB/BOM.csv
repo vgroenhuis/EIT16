@@ -1,0 +1,48 @@
+Ref,Value,Footprint,Nets in pin order
+U1,CD74HC4067E,Package_DIP:DIP-24_W15.24mm,DRIVE E08 E07 E06 E05 E04 E03 E02 E01 D00 D01 GND D03 D02 DIS E16 E15 E14 E13 E12 E11 E10 E09 V33
+C1,100n,Capacitor_THT:C_Rect_L7.0mm_W4.5mm_P5.00mm,V33 GND
+U2,CD74HC4067E,Package_DIP:DIP-24_W15.24mm,IS E08 E07 E06 E05 E04 E03 E02 E01 D04 D05 GND D07 D06 DIS E16 E15 E14 E13 E12 E11 E10 E09 V33
+C2,100n,Capacitor_THT:C_Rect_L7.0mm_W4.5mm_P5.00mm,V33 GND
+U3,CD74HC4067E,Package_DIP:DIP-24_W15.24mm,VP E08 E07 E06 E05 E04 E03 E02 E01 D08 D09 GND D11 D10 DIS E16 E15 E14 E13 E12 E11 E10 E09 V33
+C3,100n,Capacitor_THT:C_Rect_L7.0mm_W4.5mm_P5.00mm,V33 GND
+U4,CD74HC4067E,Package_DIP:DIP-24_W15.24mm,VN E08 E07 E06 E05 E04 E03 E02 E01 D12 D13 GND D15 D14 DIS E16 E15 E14 E13 E12 E11 E10 E09 V33
+C4,100n,Capacitor_THT:C_Rect_L7.0mm_W4.5mm_P5.00mm,V33 GND
+J1,Header_16,Connector_PinHeader_2.54mm:PinHeader_1x16_P2.54mm_Vertical,E01 E02 E03 E04 E05 E06 E07 E08 E09 E10 E11 E12 E13 E14 E15 E16
+R1,15k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,AC DRIVE
+C14,1u,Capacitor_THT:C_Rect_L7.0mm_W4.5mm_P5.00mm,W1 AC
+R2,1k 0.1%,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,IS MID
+R3,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,V33 DIS
+U5,MCP6022-I/P,Package_DIP:DIP-8_W7.62mm,OA OA VP GND VN OB OB V33
+C5,100n,Capacitor_THT:C_Rect_L7.0mm_W4.5mm_P5.00mm,V33 GND
+R4,100,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,OA SPLUS
+R5,100,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,OB SMINUS
+R6,1M,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,VP MID
+R7,1M,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,VN MID
+C13,4u7,Capacitor_THT:C_Rect_L7.0mm_W4.5mm_P5.00mm,V33 GND
+J2,Pico2_2,Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical,D00 D01 GND D02 D03 D04 D05 GND D06 D07 D08 D09 GND D10 D11 D12 D13 GND D14 D15
+J3,Pico2_3,Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical,NC40 NC39 GND NC37 V33 NC35 NC34 GND ADC_V ADC_I NC30 NC29 GND NC27 NC26 NC25 NC24 GND CTRL PWM
+J4,Header_4,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,W1 MID IS GND
+J5,Header_2,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,DIS CTRL
+U6,MCP6022-I/P,Package_DIP:DIP-8_W7.62mm,W1 W1 F2 GND HALF MID MID V33
+C6,100n,Capacitor_THT:C_Rect_L7.0mm_W4.5mm_P5.00mm,V33 GND
+U7,MCP6022-I/P,Package_DIP:DIP-8_W7.62mm,VI NI IS GND NP NN VV V33
+C7,100n,Capacitor_THT:C_Rect_L7.0mm_W4.5mm_P5.00mm,V33 GND
+R8,1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,PWM F1
+C8,10n,Capacitor_THT:C_Rect_L7.0mm_W4.5mm_P5.00mm,F1 GND
+R9,1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,F1 F2
+C9,10n,Capacitor_THT:C_Rect_L7.0mm_W4.5mm_P5.00mm,F2 GND
+R10,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,V33 HALF
+R11,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,HALF GND
+C10,1u,Capacitor_THT:C_Rect_L7.0mm_W4.5mm_P5.00mm,HALF GND
+R12,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,NI MID
+R13,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,VI NI
+R14,10k 0.1%,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,SPLUS NP
+R15,100k 0.1%,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,MID NP
+R16,10k 0.1%,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,SMINUS NN
+R17,100k 0.1%,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,VV NN
+R18,330,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,VI ADC_I
+R19,330,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,VV ADC_V
+C11,4n7,Capacitor_THT:C_Rect_L7.0mm_W4.5mm_P5.00mm,ADC_I GND
+C12,4n7,Capacitor_THT:C_Rect_L7.0mm_W4.5mm_P5.00mm,ADC_V GND
+A1,Raspberry Pi Pico 2 with headers (non-W),Module on J2 and J3,USB toward top edge
+JP1,Removable 2.54 mm shunt,J5,Remove to disable
